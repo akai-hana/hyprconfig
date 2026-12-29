@@ -1,0 +1,15 @@
+* {
+  font-family: "FiraCode Nerd Font Propo", "Noto Sans CJK JP";
+  font-size: 19px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  transition: none;
+}
+window#waybar { background: transparent; color: #ebd9bc; }
+#workspaces button { min-width: 35px; padding: 0; color: #ebd9bc; background: transparent; }
+#workspaces button.active { background: #ac3232; color: #eeeeee; }
+#window { color: #ac3232; }
+#cpu, #memory { color: #52263e; }
+#pulseaudio, #backlight { color: #007373; }
+#clock { padding-right: 8px; }
